@@ -1,0 +1,47 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Corn Belt corridor map</title>
+<desc>Schematic showing Iowa as the hub market, with Nebraska on the same transport corridor (stable long-run price link) and Ohio on a different corridor (no stable long-run link).</desc>
+
+<rect x="0" y="0" width="1280" height="720" fill="#ffffff"/>
+
+<ellipse cx="640" cy="380" rx="520" ry="220" fill="#f7f4ec" stroke="#999999" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="640" y="205" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="16" font-style="italic" fill="#6b6b63">U.S. Corn Belt region (approximate)</text>
+
+<line x1="442" y1="380" x2="585" y2="380" stroke="#2e7d32" stroke-width="4"/>
+<text x="513" y="285" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" font-weight="bold" fill="#1b5e20">Same corridor</text>
+<text x="513" y="304" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#1b5e20">Western rail &amp; barge</text>
+<text x="513" y="322" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#1b5e20">→ stable link, p = 0.008</text>
+
+<line x1="695" y1="380" x2="878" y2="380" stroke="#8a8a8a" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="786" y="285" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" font-weight="bold" fill="#4a4a4a">Different corridor</text>
+<text x="786" y="304" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#4a4a4a">Eastern rail / Great Lakes</text>
+<text x="786" y="322" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#4a4a4a">→ no link, p = 0.15</text>
+
+<circle cx="400" cy="380" r="42" fill="#2e7d32"/>
+<text x="400" y="386" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="18" font-weight="bold" fill="#ffffff">NE</text>
+<text x="400" y="444" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="17" font-weight="bold" fill="#1b5e20">Nebraska</text>
+
+<circle cx="640" cy="380" r="55" fill="#0d2c54"/>
+<text x="640" y="378" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20" font-weight="bold" fill="#ffffff">IA</text>
+<text x="640" y="398" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="13" fill="#cfe0f5">hub</text>
+<text x="640" y="457" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="17" font-weight="bold" fill="#0d2c54">Iowa</text>
+
+<circle cx="920" cy="380" r="42" fill="#5f5f5f"/>
+<text x="920" y="386" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="18" font-weight="bold" fill="#ffffff">OH</text>
+<text x="920" y="444" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="17" font-weight="bold" fill="#3d3d3d">Ohio</text>
+
+<line x1="150" y1="650" x2="220" y2="650" stroke="#8a8a8a" stroke-width="1.2" marker-end="url(#warr)"/>
+<text x="140" y="655" text-anchor="end" font-family="'Times New Roman', Times, serif" font-size="14" fill="#6b6b63">West</text>
+<line x1="1060" y1="650" x2="1130" y2="650" stroke="#8a8a8a" stroke-width="1.2" marker-end="url(#earr)"/>
+<text x="1140" y="655" text-anchor="start" font-family="'Times New Roman', Times, serif" font-size="14" fill="#6b6b63">East</text>
+
+<defs>
+<marker id="warr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#8a8a8a" stroke-width="1.4"/>
+</marker>
+<marker id="earr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#8a8a8a" stroke-width="1.4"/>
+</marker>
+</defs>
+
+</svg>

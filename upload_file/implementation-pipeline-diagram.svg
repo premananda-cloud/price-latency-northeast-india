@@ -1,0 +1,95 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Analysis pipeline architecture</title>
+<desc>Four-stage pipeline (fetch, clean, analyze, validate) orchestrated by pipeline.py, wrapped by experiment.py for run tracking, producing a consolidated report.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#0d2c54" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="1280" height="720" fill="#ffffff"/>
+
+<text x="640" y="45" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="17" fill="#5f6368">Data: USDA NASS QuickStats API — public, monthly corn price-received series, Jan 2015–May 2026 (137 months)</text>
+
+<g>
+<rect x="120" y="120" width="230" height="150" rx="10" fill="#eaf2fb" stroke="#2e75b6" stroke-width="1.2"/>
+<text x="235" y="148" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#5f6368">fetch.py</text>
+<text x="235" y="176" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20" font-weight="bold" fill="#0d2c54">Fetch</text>
+<text x="235" y="204" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" fill="#333333">
+<tspan x="235" dy="0">NASS API client,</tspan>
+<tspan x="235" dy="20">raw CSV cache</tspan>
+</text>
+</g>
+
+<g>
+<rect x="390" y="120" width="230" height="150" rx="10" fill="#eaf2fb" stroke="#2e75b6" stroke-width="1.2"/>
+<text x="505" y="148" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#5f6368">clean.py</text>
+<text x="505" y="176" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20" font-weight="bold" fill="#0d2c54">Clean &amp; align</text>
+<text x="505" y="204" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" fill="#333333">
+<tspan x="505" dy="0">Suppression codes → NaN,</tspan>
+<tspan x="505" dy="20">monthly panel + returns</tspan>
+</text>
+</g>
+
+<g>
+<rect x="660" y="120" width="230" height="150" rx="10" fill="#eaf2fb" stroke="#2e75b6" stroke-width="1.2"/>
+<text x="775" y="148" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#5f6368">analysis.py</text>
+<text x="775" y="176" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20" font-weight="bold" fill="#0d2c54">Analyze</text>
+<text x="775" y="204" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" fill="#333333">
+<tspan x="775" dy="0">TLCC · Granger ·</tspan>
+<tspan x="775" dy="20">cointegration · break test</tspan>
+</text>
+</g>
+
+<g>
+<rect x="930" y="120" width="230" height="150" rx="10" fill="#eaf2fb" stroke="#2e75b6" stroke-width="1.2"/>
+<text x="1045" y="148" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="14" fill="#5f6368">validation.py</text>
+<text x="1045" y="176" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="20" font-weight="bold" fill="#0d2c54">Validate</text>
+<text x="1045" y="204" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" fill="#333333">
+<tspan x="1045" dy="0">Train/holdout backtest,</tspan>
+<tspan x="1045" dy="20">multi-state robustness</tspan>
+</text>
+</g>
+
+<line x1="350" y1="195" x2="388" y2="195" stroke="#0d2c54" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="620" y1="195" x2="658" y2="195" stroke="#0d2c54" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="890" y1="195" x2="928" y2="195" stroke="#0d2c54" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+<circle cx="215" cy="289" r="7" fill="#2e7d32"/>
+<text x="215" y="293" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="10" fill="#ffffff" font-weight="bold">✓</text>
+<text x="228" y="293" font-family="'Times New Roman', Times, serif" font-size="13" fill="#2e7d32">Confirmed working</text>
+
+<circle cx="485" cy="289" r="7" fill="#2e7d32"/>
+<text x="485" y="293" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="10" fill="#ffffff" font-weight="bold">✓</text>
+<text x="498" y="293" font-family="'Times New Roman', Times, serif" font-size="13" fill="#2e7d32">Confirmed working</text>
+
+<circle cx="755" cy="289" r="7" fill="#2e7d32"/>
+<text x="755" y="293" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="10" fill="#ffffff" font-weight="bold">✓</text>
+<text x="768" y="293" font-family="'Times New Roman', Times, serif" font-size="13" fill="#2e7d32">Confirmed working</text>
+
+<circle cx="1025" cy="289" r="7" fill="#2e7d32"/>
+<text x="1025" y="293" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="10" fill="#ffffff" font-weight="bold">✓</text>
+<text x="1038" y="293" font-family="'Times New Roman', Times, serif" font-size="13" fill="#2e7d32">Confirmed working</text>
+
+<rect x="100" y="330" width="1080" height="80" rx="10" fill="#fdf3e3" stroke="#d68f1f" stroke-width="1.2"/>
+<text x="640" y="362" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="18" font-weight="bold" fill="#7a4e0a">pipeline.py</text>
+<text x="640" y="387" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" fill="#5f4318">Orchestrates fetch → clean → analyze → validate end-to-end for one state pair; returns one consolidated report</text>
+
+<line x1="640" y1="270" x2="640" y2="328" stroke="#0d2c54" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+<rect x="60" y="440" width="1160" height="90" rx="10" fill="#f3edfa" stroke="#6a4fa3" stroke-width="1.2"/>
+<text x="640" y="473" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="18" font-weight="bold" fill="#3d2a63">experiment.py</text>
+<text x="640" y="498" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" fill="#4a3468">
+<tspan x="640" dy="0">Adds run isolation and provenance — manifest.json (params, git commit,</tspan>
+<tspan x="640" dy="20">data hash) per run, plus registry.csv indexing every run for comparison</tspan>
+</text>
+
+<line x1="640" y1="410" x2="640" y2="438" stroke="#0d2c54" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+<rect x="390" y="570" width="500" height="90" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="640" y="603" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="18" font-weight="bold" fill="#1b5e20">Consolidated report</text>
+<text x="640" y="628" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="15" fill="#2e7d32">Figures + tables → paper &amp; this presentation</text>
+
+<line x1="640" y1="530" x2="640" y2="568" stroke="#0d2c54" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+</svg>
